@@ -1,0 +1,22 @@
+Date,Product,Category,Quantity,Sales_Amount,Customer_ID,Region,Sales_Rep,Payment_Method
+2024-01-01,CRM Software,Software,2,5000.00,C001,North,Alice Johnson,Credit Card
+2024-01-02,Data Analytics Tool,Software,1,3000.00,C002,West,Bob Smith,Bank Transfer
+2024-01-03,Cloud Storage,Infrastructure,5,2500.00,C003,South,Carol Davis,Check
+2024-01-04,AI Assistant,Software,3,4500.00,C004,East,David Wilson,Credit Card
+2024-01-05,Server Hardware,Hardware,2,8000.00,C005,North,Alice Johnson,Bank Transfer
+2024-01-06,Network Security,Software,1,4000.00,C006,West,Bob Smith,Credit Card
+2024-01-07,Database License,Software,4,6000.00,C007,South,Carol Davis,Check
+2024-01-08,Backup Solution,Infrastructure,2,3500.00,C008,East,David Wilson,Credit Card
+2024-01-09,Training Program,Service,10,2000.00,C009,North,Alice Johnson,Bank Transfer
+2024-01-10,Consulting Hours,Service,20,4000.00,C010,West,Bob Smith,Credit Card
+2024-01-11,Web Hosting,Infrastructure,12,1800.00,C001,North,Alice Johnson,Check
+2024-01-12,Mobile App,Software,1,2500.00,C002,West,Bob Smith,Credit Card
+2024-01-13,Data Migration,Service,1,5000.00,C003,South,Carol Davis,Bank Transfer
+2024-01-14,Firewall Device,Hardware,3,4500.00,C004,East,David Wilson,Credit Card
+2024-01-15,API Integration,Service,1,3500.00,C005,North,Alice Johnson,Check
+2024-01-16,Cloud Backup,Infrastructure,8,3200.00,C006,West,Bob Smith,Credit Card
+2024-01-17,User Training,Service,15,3000.00,C007,South,Carol Davis,Bank Transfer
+2024-01-18,SSL Certificate,Infrastructure,25,1250.00,C008,East,David Wilson,Credit Card
+2024-01-19,Data Recovery,Service,1,6000.00,C009,North,Alice Johnson,Check
+2024-01-20,System Audit,Service,1,4500.00,C010,West,Bob Smith,Credit Card
+2024-01-21,Software License,Software,6,7200.00,C001,North,Alice Johnson,Bank Transfer

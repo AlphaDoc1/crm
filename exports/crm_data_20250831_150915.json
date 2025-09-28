@@ -1,0 +1,339 @@
+{
+  "customers": [
+    {
+      "customer_id": "789fa554-afed-4d15-93d6-e3f2ff2bd7ed",
+      "name": "Jennifer Lee",
+      "email": "jennifer.lee@realestate.com",
+      "phone": "+1-555-0110",
+      "company": "Real Estate Plus",
+      "industry": "Real Estate",
+      "status": "prospect",
+      "created_date": "2024-10-05T00:00:00",
+      "last_contact": "2024-11-15T00:00:00",
+      "total_revenue": 0.0,
+      "last_purchase_date": null,
+      "notes": "Real estate development",
+      "tags": [
+        "real-estate",
+        "development",
+        "property"
+      ],
+      "source": "trade_show",
+      "assigned_to": "Bob Davis"
+    },
+    {
+      "customer_id": "80e2c733-e9ef-4920-8f07-66e1bb642188",
+      "name": "Robert Johnson",
+      "email": "robert.johnson@logistics.com",
+      "phone": "+1-555-0109",
+      "company": "Logistics Pro",
+      "industry": "Logistics",
+      "status": "lead",
+      "created_date": "2024-09-30T00:00:00",
+      "last_contact": "2024-11-28T00:00:00",
+      "total_revenue": 12000.0,
+      "last_purchase_date": "2024-09-05T00:00:00",
+      "notes": "Supply chain logistics",
+      "tags": [
+        "logistics",
+        "supply-chain",
+        "transport"
+      ],
+      "source": "cold_call",
+      "assigned_to": "Alice Johnson"
+    },
+    {
+      "customer_id": "a38f4a24-e7b8-48f6-afc1-a4a8e5422f8b",
+      "name": "Maria Garcia",
+      "email": "maria.garcia@education.com",
+      "phone": "+1-555-0108",
+      "company": "Education First",
+      "industry": "Education",
+      "status": "active",
+      "created_date": "2024-08-22T00:00:00",
+      "last_contact": "2024-12-12T00:00:00",
+      "total_revenue": 15000.0,
+      "last_purchase_date": "2024-10-25T00:00:00",
+      "notes": "Educational institution",
+      "tags": [
+        "education",
+        "institution",
+        "non-profit"
+      ],
+      "source": "referral",
+      "assigned_to": "David Lee"
+    },
+    {
+      "customer_id": "ab865896-0f3c-4b31-b44e-f5f58f62582a",
+      "name": "James Wilson",
+      "email": "james.wilson@startup.com",
+      "phone": "+1-555-0107",
+      "company": "StartupXYZ",
+      "industry": "Technology",
+      "status": "prospect",
+      "created_date": "2024-07-15T00:00:00",
+      "last_contact": "2024-11-10T00:00:00",
+      "total_revenue": 0.0,
+      "last_purchase_date": null,
+      "notes": "Early-stage tech startup",
+      "tags": [
+        "startup",
+        "tech",
+        "early-stage"
+      ],
+      "source": "website",
+      "assigned_to": "Carol White"
+    },
+    {
+      "customer_id": "f8c0d037-2c07-46db-b154-ab0c9b72d0c4",
+      "name": "Lisa Thompson",
+      "email": "lisa.thompson@consulting.com",
+      "phone": "+1-555-0106",
+      "company": "Consulting Partners",
+      "industry": "Consulting",
+      "status": "lead",
+      "created_date": "2024-06-08T00:00:00",
+      "last_contact": "2024-11-20T00:00:00",
+      "total_revenue": 8000.0,
+      "last_purchase_date": "2024-08-15T00:00:00",
+      "notes": "Management consulting firm",
+      "tags": [
+        "consulting",
+        "management",
+        "professional"
+      ],
+      "source": "referral",
+      "assigned_to": "Bob Davis"
+    },
+    {
+      "customer_id": "4e5c88e5-fcbc-474d-84f5-5ffec31a171c",
+      "name": "Alex Rodriguez",
+      "email": "alex.rodriguez@manufacturing.com",
+      "phone": "+1-555-0105",
+      "company": "Manufacturing Co",
+      "industry": "Manufacturing",
+      "status": "active",
+      "created_date": "2024-05-12T00:00:00",
+      "last_contact": "2024-12-05T00:00:00",
+      "total_revenue": 32000.0,
+      "last_purchase_date": "2024-11-30T00:00:00",
+      "notes": "Heavy machinery manufacturer",
+      "tags": [
+        "manufacturing",
+        "heavy",
+        "enterprise"
+      ],
+      "source": "website",
+      "assigned_to": "Alice Johnson"
+    },
+    {
+      "customer_id": "40969ae5-cb54-445b-bb3e-c629eb9bd636",
+      "name": "Emily Brown",
+      "email": "emily.brown@financepro.com",
+      "phone": "+1-555-0104",
+      "company": "FinancePro Solutions",
+      "industry": "Finance",
+      "status": "prospect",
+      "created_date": "2024-04-20T00:00:00",
+      "last_contact": "2024-11-25T00:00:00",
+      "total_revenue": 0.0,
+      "last_purchase_date": null,
+      "notes": "Financial services company",
+      "tags": [
+        "finance",
+        "services",
+        "prospect"
+      ],
+      "source": "trade_show",
+      "assigned_to": "David Lee"
+    },
+    {
+      "customer_id": "b845b8ec-aadb-4611-985e-e8c3b4be94ad",
+      "name": "Mike Chen",
+      "email": "mike.chen@retailmart.com",
+      "phone": "+1-555-0103",
+      "company": "RetailMart",
+      "industry": "Retail",
+      "status": "lead",
+      "created_date": "2024-03-05T00:00:00",
+      "last_contact": "2024-12-01T00:00:00",
+      "total_revenue": 5000.0,
+      "last_purchase_date": "2024-09-10T00:00:00",
+      "notes": "Retail chain expansion",
+      "tags": [
+        "retail",
+        "chain",
+        "expansion"
+      ],
+      "source": "cold_call",
+      "assigned_to": "Carol White"
+    },
+    {
+      "customer_id": "5002130d-b794-42f3-b07e-e34aabe943dc",
+      "name": "Sarah Wilson",
+      "email": "sarah.wilson@healthplus.com",
+      "phone": "+1-555-0102",
+      "company": "HealthPlus Medical",
+      "industry": "Healthcare",
+      "status": "active",
+      "created_date": "2024-02-10T00:00:00",
+      "last_contact": "2024-12-10T00:00:00",
+      "total_revenue": 18000.0,
+      "last_purchase_date": "2024-10-15T00:00:00",
+      "notes": "Medical equipment supplier",
+      "tags": [
+        "healthcare",
+        "medical",
+        "enterprise"
+      ],
+      "source": "referral",
+      "assigned_to": "Bob Davis"
+    },
+    {
+      "customer_id": "0226d479-088b-463c-941d-294753a14835",
+      "name": "John Smith",
+      "email": "john.smith@techcorp.com",
+      "phone": "+1-555-0101",
+      "company": "TechCorp Inc",
+      "industry": "Technology",
+      "status": "active",
+      "created_date": "2024-01-15T00:00:00",
+      "last_contact": "2024-12-15T00:00:00",
+      "total_revenue": 25000.0,
+      "last_purchase_date": "2024-11-20T00:00:00",
+      "notes": "High-value enterprise customer",
+      "tags": [
+        "enterprise",
+        "tech",
+        "premium"
+      ],
+      "source": "website",
+      "assigned_to": "Alice Johnson"
+    }
+  ],
+  "sales": [
+    {
+      "sale_id": "f5a2b333-e9fc-4057-8f51-45abe6e46a49",
+      "customer_id": "cust_003",
+      "product": "Additional Licenses",
+      "amount": 3000.0,
+      "sale_date": "2024-12-05T00:00:00",
+      "salesperson": "Carol White",
+      "status": "pending",
+      "notes": "Additional user licenses",
+      "commission": 300.0,
+      "payment_terms": "Net 30"
+    },
+    {
+      "sale_id": "bb3f62ce-af15-4ccd-b2e6-e391c124ea3e",
+      "customer_id": "cust_001",
+      "product": "Software Maintenance",
+      "amount": 5000.0,
+      "sale_date": "2024-12-01T00:00:00",
+      "salesperson": "Alice Johnson",
+      "status": "pending",
+      "notes": "Annual maintenance contract",
+      "commission": 500.0,
+      "payment_terms": "Net 30"
+    },
+    {
+      "sale_id": "b1d67817-b800-42f4-9699-d16604244b35",
+      "customer_id": "cust_005",
+      "product": "Manufacturing Software",
+      "amount": 32000.0,
+      "sale_date": "2024-11-30T00:00:00",
+      "salesperson": "Alice Johnson",
+      "status": "completed",
+      "notes": "Factory automation software",
+      "commission": 3200.0,
+      "payment_terms": "Net 60"
+    },
+    {
+      "sale_id": "6bea1e09-a9c3-4ffb-aa36-c6a8867bd1c5",
+      "customer_id": "cust_002",
+      "product": "Equipment Upgrade",
+      "amount": 8000.0,
+      "sale_date": "2024-11-28T00:00:00",
+      "salesperson": "Bob Davis",
+      "status": "pending",
+      "notes": "Hardware upgrade package",
+      "commission": 800.0,
+      "payment_terms": "Net 45"
+    },
+    {
+      "sale_id": "7fd528a9-75fa-406b-889f-09451f23a0fc",
+      "customer_id": "cust_001",
+      "product": "Enterprise Software License",
+      "amount": 25000.0,
+      "sale_date": "2024-11-20T00:00:00",
+      "salesperson": "Alice Johnson",
+      "status": "completed",
+      "notes": "Annual enterprise license renewal",
+      "commission": 2500.0,
+      "payment_terms": "Net 30"
+    },
+    {
+      "sale_id": "010c5140-34b4-4ef7-bb2f-5c753d17817e",
+      "customer_id": "cust_008",
+      "product": "Educational Platform",
+      "amount": 15000.0,
+      "sale_date": "2024-10-25T00:00:00",
+      "salesperson": "David Lee",
+      "status": "completed",
+      "notes": "Learning management system",
+      "commission": 1500.0,
+      "payment_terms": "Net 45"
+    },
+    {
+      "sale_id": "0736b646-ec9e-4af5-93a4-b931ab4ec929",
+      "customer_id": "cust_002",
+      "product": "Medical Equipment Package",
+      "amount": 18000.0,
+      "sale_date": "2024-10-15T00:00:00",
+      "salesperson": "Bob Davis",
+      "status": "completed",
+      "notes": "Complete medical imaging suite",
+      "commission": 1800.0,
+      "payment_terms": "Net 45"
+    },
+    {
+      "sale_id": "fe6825b0-6364-4128-b640-277fa01099aa",
+      "customer_id": "cust_003",
+      "product": "Retail POS System",
+      "amount": 5000.0,
+      "sale_date": "2024-09-10T00:00:00",
+      "salesperson": "Carol White",
+      "status": "completed",
+      "notes": "Point of sale system for new store",
+      "commission": 500.0,
+      "payment_terms": "Net 30"
+    },
+    {
+      "sale_id": "c5749d1c-ec2b-41a9-aaf8-225283234b75",
+      "customer_id": "cust_009",
+      "product": "Logistics Software",
+      "amount": 12000.0,
+      "sale_date": "2024-09-05T00:00:00",
+      "salesperson": "Alice Johnson",
+      "status": "completed",
+      "notes": "Supply chain management platform",
+      "commission": 1200.0,
+      "payment_terms": "Net 30"
+    },
+    {
+      "sale_id": "906cd797-6277-4e43-8cb1-6861de81d46a",
+      "customer_id": "cust_006",
+      "product": "Consulting Services",
+      "amount": 8000.0,
+      "sale_date": "2024-08-15T00:00:00",
+      "salesperson": "Bob Davis",
+      "status": "completed",
+      "notes": "Process optimization consulting",
+      "commission": 800.0,
+      "payment_terms": "Net 30"
+    }
+  ],
+  "meetings": [],
+  "action_items": [],
+  "email_templates": []
+}
